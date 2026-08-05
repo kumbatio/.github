@@ -1,0 +1,5 @@
+# Org-wide default funding links (repos without their own FUNDING.yml inherit this).
+# Add only when GitHub Sponsors is approved and kumbat.io/support is live.
+
+github: [kumbatio]
+custom: ['https://kumbat.io/support']

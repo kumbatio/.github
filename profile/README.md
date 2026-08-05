@@ -16,16 +16,16 @@ Read the full argument: [kumbat.io/manifesto](https://kumbat.io/manifesto) · Ag
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| [`energy-system`](https://github.com/kumbatio/energy-system) | SDK for energy-aware application behavior | Published — pre-1.0 |
-| Anasa | Writing and thinking workspace | Planned |
-| MPath | Project and work coordination | Planned |
-| Nami | AI cognitive support copilot | Planned |
+| [`energy-system`](https://github.com/kumbatio/energy-system) | SDK for energy-aware application behavior | **Live** — `pnpm add @kumbatio/energy-system` |
+| [Anasa](https://anasa.md) | Local-first writing and thinking workspace | **Public alpha** |
+| MPath | Project and work coordination | In Development |
+| Nami | AI cognitive support copilot | In Development |
 
-Everything user-facing is built on `energy-system` — the apps are reference implementations of the same model the SDK gives everyone else.
+Everything user-facing is built on `energy-system` — the apps are reference implementations of the same model the SDK gives everyone else. It's already proven outside the ecosystem too: [Meltemi](https://meltemi.email), an email client in private beta from our [entro314 labs](https://github.com/entro314-labs) studio, is built outside the Kumbatio product line and runs its notification deferral and focus sessions on the SDK alone.
 
 ## Get involved
 
-- **Developers:** try [`energy-system`](https://github.com/kumbatio/energy-system), open issues, contribute adaptation strategies. Shipping one energy-aware feature in your own app is the single most useful thing you can do.
+- **Developers:** `energy-system` is live — [docs.kumbat.io](https://docs.kumbat.io) has quickstarts and a [production patterns guide](https://docs.kumbat.io/docs/energy-system/guides/production-patterns). Shipping one energy-aware feature in your own app is the single most useful thing you can do.
 - **Everyone:** [sign the manifesto](https://kumbat.io/endorse) · [join the beta waitlist](https://kumbat.io/waitlist)
 - **Contact:** [hello@kumbat.io](mailto:hello@kumbat.io)
 

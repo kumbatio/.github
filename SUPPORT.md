@@ -2,7 +2,7 @@
 
 ## Questions about using `energy-system`
 
-Open an [issue](https://github.com/kumbatio/energy-system/issues) — short is fine. The minimum viable question is two sentences; nobody here expects a perfectly formatted report.
+Once the `energy-system` repo is public, open a discussion or an issue — whichever costs you less. Until then, email [hello@kumbat.io](mailto:hello@kumbat.io). The minimum viable question is two sentences; nobody here expects a perfectly formatted report.
 
 Response pace is honest, not instant: this project is maintained at real human capacity. Usually within a few days.
 
