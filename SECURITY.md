@@ -8,7 +8,7 @@ You'll get an acknowledgment within a few days and honest updates as the fix pro
 
 ## Scope
 
-All repositories under this organization. Of particular interest: anything that could leak a person's energy/capacity state off-device — the local-first privacy model is a core guarantee, and violations of it are treated as high severity even when the data seems harmless.
+All repositories under this organization. Of particular interest: anything that could leak a person's energy/capacity state off-device - the local-first privacy model is a core guarantee, and violations of it are treated as high severity even when the data seems harmless.
 
 ## Supported versions
 
